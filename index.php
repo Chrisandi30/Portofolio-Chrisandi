@@ -200,7 +200,7 @@
                         <p class="experience-summary">Posisi sebagai admin dan IT Support yang bertugas merekap dan memonitoring data, mendata surat masuk dan surat keluar dan beberapa pekerjaan IT Support seperti TroubleShooting.</p>
                         <div class="experience-gallery" aria-label="Dokumentasi magang">
                             <img class="experience-thumb" src="img/portfolio/magang2.jpeg" alt="Placeholder dokumentasi kegiatan kerja">
-                            <img class="experience-thumb" src="img/portfolio/magang3.png" alt="Placeholder dokumentasi kolaborasi tim">
+                            <img class="experience-thumb" src="img/portfolio/magang3.jpeg" alt="Placeholder dokumentasi kolaborasi tim">
                             <img class="experience-thumb" src="img/portfolio/magang4.jpeg" alt="Placeholder dokumentasi suasana kerja">
                             <img class="experience-thumb" src="img/portfolio/magang5.jpeg" alt="Placeholder dokumentasi suasana kerja">
                             <img class="experience-thumb" src="img/portfolio/magang6.jpeg" alt="Placeholder dokumentasi suasana kerja">
