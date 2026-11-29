@@ -163,11 +163,12 @@ body[data-aos-duration] .certificate-card[data-aos] { transition: opacity .7s cu
 .experience-hint { margin: 18px 0 0; color: #777585; font-size: 11px; text-align: center; }
 .experience-dialog { width: min(720px,calc(100% - 32px)); max-width: none; max-height: min(84vh,800px); padding: 28px 32px 32px; overflow: auto; overscroll-behavior-y: contain; -webkit-overflow-scrolling: touch; border: 1px solid rgba(190,174,255,.2); border-radius: 20px; background: #12121b; color: var(--text); box-shadow: 0 28px 100px rgba(0,0,0,.6); }
 .experience-dialog::backdrop { background: rgba(5,5,9,.76); }
-.experience-dialog-header { position: sticky; top: -28px; z-index: 2; display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; margin: -4px 0 18px; padding: 4px 0 13px; border-bottom: 1px solid var(--line); background: #12121b; }
+.experience-dialog-header { position: sticky; top: -28px; z-index: 2; display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; margin: -4px 0 18px; padding: 14px 0 13px; border-bottom: 1px solid var(--line); background: #12121b; }
 .experience-dialog-header .eyebrow { margin-bottom: 4px; font-size: 10px; }
 .experience-dialog-header h3 { margin: 0; font-size: 24px; line-height: 1.3; }
-.experience-dialog-close { flex: 0 0 36px; width: 36px; height: 36px; border: 0; border-radius: 50%; background: #242132; color: #eee9ff; font-size: 25px; line-height: 1; cursor: pointer; }
-.experience-dialog-close:hover { background: #403264; }
+.experience-dialog-close { flex: 0 0 42px; width: 42px; height: 42px; display: grid; place-items: center; padding: 0 0 2px; border: 1px solid rgba(190,174,255,.2); border-radius: 50%; background: #242132; color: #eee9ff; font-size: 24px; font-weight: 600; line-height: 1; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,.2); transition: background .2s,border-color .2s,transform .2s,box-shadow .2s; }
+.experience-dialog-close:hover { transform: rotate(90deg); border-color: rgba(190,174,255,.55); background: #403264; box-shadow: 0 6px 18px rgba(0,0,0,.3); }
+.experience-dialog-close:focus-visible { outline: 2px solid var(--purple-light); outline-offset: 3px; }
 .experience-dialog-body .experience-modal-subtitle { margin: 0 0 18px; color: var(--purple-light); font-size: 15px; }
 .experience-facts { display: grid; grid-template-columns: 115px 1fr; gap: 9px 16px; margin: 0 0 24px; }
 .experience-facts div { display: contents; }
@@ -245,7 +246,7 @@ body[data-aos-duration] .certificate-card[data-aos] { transition: opacity .7s cu
 .certificate-hint { margin: 8px 0 0; color: #777585; font-size: 10px; }
 .certificate-dialog { width: min(1000px,calc(100% - 32px)); max-width: none; max-height: min(92svh,900px); padding: 20px; overflow: auto; border: 1px solid rgba(190,174,255,.2); border-radius: 18px; background: #12121b; color: var(--text); box-shadow: 0 28px 100px rgba(0,0,0,.6); }
 .certificate-dialog::backdrop { background: rgba(5,5,9,.82); backdrop-filter: blur(4px); }
-.certificate-dialog-header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 14px; }
+.certificate-dialog-header { position: sticky; top: -20px; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: -4px 0 14px; padding: 12px 0 10px; border-bottom: 1px solid var(--line); background: #12121b; }
 .certificate-dialog.is-image-only .certificate-dialog-header { justify-content: flex-end; }
 .certificate-dialog-header h3 { margin: 0; font-size: 18px; }
 .certificate-dialog-image { display: block; width: 100%; max-height: calc(92svh - 100px); border-radius: 8px; object-fit: contain; }

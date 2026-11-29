@@ -199,15 +199,15 @@
                         <h3>Biro Administrasi Pembangunan Provinsi Sumatera Utara</h3>
                         <p class="experience-summary">Posisi sebagai admin dan IT Support yang bertugas merekap dan memonitoring data, mendata surat masuk dan surat keluar dan beberapa pekerjaan IT Support seperti TroubleShooting.</p>
                         <div class="experience-gallery" aria-label="Dokumentasi magang">
-                            <img class="experience-thumb" src="img/portfolio/magang2.png" alt="Placeholder dokumentasi kegiatan kerja">
+                            <img class="experience-thumb" src="img/portfolio/magang2.jpeg" alt="Placeholder dokumentasi kegiatan kerja">
                             <img class="experience-thumb" src="img/portfolio/magang3.png" alt="Placeholder dokumentasi kolaborasi tim">
-                            <img class="experience-thumb" src="img/portfolio/magang4.png" alt="Placeholder dokumentasi suasana kerja">
-                            <img class="experience-thumb" src="img/portfolio/magang5.png" alt="Placeholder dokumentasi suasana kerja">
-                            <img class="experience-thumb" src="img/portfolio/magang6.png" alt="Placeholder dokumentasi suasana kerja">
-                            <img class="experience-thumb" src="img/portfolio/magang7.png" alt="Placeholder dokumentasi suasana kerja">
-                            <img class="experience-thumb" src="img/portfolio/magang8.png" alt="Placeholder dokumentasi suasana kerja">
-                            <img class="experience-thumb" src="img/portfolio/magang9.png" alt="Placeholder dokumentasi suasana kerja">
-                            <img class="experience-thumb" src="img/portfolio/magang10.png" alt="Placeholder dokumentasi suasana kerja">
+                            <img class="experience-thumb" src="img/portfolio/magang4.jpeg" alt="Placeholder dokumentasi suasana kerja">
+                            <img class="experience-thumb" src="img/portfolio/magang5.jpeg" alt="Placeholder dokumentasi suasana kerja">
+                            <img class="experience-thumb" src="img/portfolio/magang6.jpeg" alt="Placeholder dokumentasi suasana kerja">
+                            <img class="experience-thumb" src="img/portfolio/magang7.jpeg" alt="Placeholder dokumentasi suasana kerja">
+                            <img class="experience-thumb" src="img/portfolio/magang8.jpeg" alt="Placeholder dokumentasi suasana kerja">
+                            <img class="experience-thumb" src="img/portfolio/magang9.jpeg" alt="Placeholder dokumentasi suasana kerja">
+                            <img class="experience-thumb" src="img/portfolio/magang10.jpeg" alt="Placeholder dokumentasi suasana kerja">
                         </div>
                         <button class="experience-detail-button" type="button">Lihat Detail</button>
                         <div class="experience-extra" hidden>
