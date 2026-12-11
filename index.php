@@ -355,6 +355,12 @@
                         </button>
                         <div><h3>Sertifikat Magang</h3><p>Magang di Biro Administrasi Pembangunan Provinsi Sumatera Utara dengan Nilai 92/100</p><small>Biro Administrasi Pembangunan Provinsi Sumatera Utara · 2026</small></div>
                     </article>
+                    <article class="certificate-card" data-aos="fade-up">
+                        <button class="certificate-open" type="button" aria-label="Lihat sertifikat Belajar Dasar Pemrograman JavaScript">
+                            <img class="certificate-preview" src="img/sertifikat/Sertifikat TOEIC.jpg" alt="Sertifikat Belajar Dasar Pemrograman JavaScript">
+                        </button>
+                        <div><h3>Sertifikat TOEIC</h3><p>TOEIC (Test of English for International Communication) dengan Score 465</p><small>ITC · 2026</small></div>
+                    </article>
                     <article class="certificate-card" data-aos="fade-up" data-aos-delay="75">
                         <button class="certificate-open" type="button" aria-label="Lihat sertifikat Pelatihan Digital Dasar Dengan Kecerdasan AI">
                             <img class="certificate-preview" src="img/sertifikat/sertifikat pelatihan komdigi.jpg" alt="Sertifikat Pelatihan Digital Dasar Dengan Kecerdasan AI">
